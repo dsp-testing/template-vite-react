@@ -68,7 +68,7 @@
     "react-router-dom": "^6.14.2",
     "uswds": "^2.14.0",
     "uuid": "^9.0.0",
-    "yup": "^1.2.0"
+    "yup": "^1.7.1"
   },
   "devDependencies": {
     "@babel/core": "^7.22.10",
